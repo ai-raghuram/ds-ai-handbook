@@ -8,6 +8,7 @@
 
 | Name | Focus | Frequency | Link |
 |------|-------|-----------|------|
+| AI Weekly | Expert-reading signals across models, agents, research, funding, and policy | 3× weekly | [aiweekly.co](https://aiweekly.co/) |
 | ⭐ The Batch (DeepLearning.AI) | ML/DL/GenAI news + commentary | Weekly | [deeplearning.ai/the-batch](https://www.deeplearning.ai/the-batch/) |
 | ⭐ Ahead of AI | LLMs, research papers | Biweekly | [magazine.sebastianraschka.com](https://magazine.sebastianraschka.com/) |
 | ⭐ The Gradient Descent | ML research + industry | Weekly | [thegradient.pub](https://thegradient.pub/) |
